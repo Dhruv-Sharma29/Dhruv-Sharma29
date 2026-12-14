@@ -1,0 +1,35 @@
+name: Graveyard
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/graveyard.py"
+      - ".github/workflows/graveyard.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  graveyard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Draw the graveyard
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/graveyard.py --user "${{ github.repository_owner }}" -o dist/graveyard.svg
+
+      # Published to the orphan `output` branch so the daily refresh never adds
+      # commits to main. The README points at raw.githubusercontent.com/.../output/.
+      - name: Push to the output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
