@@ -20,26 +20,34 @@
 <a href="https://dhruvsharma29.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
 <a href="https://leetcode.com/u/DhruvSharma29/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
 
+<br><br>
+
+**AI engineer. I build LLM systems that are safe to let act, and I measure whether they actually work.**
+
+B.Tech CSE (AI & Data Science) student at Graphic Era, Dehradun
+
 </div>
 
----
+## `~/` results
 
-## `~/` whoami
+Each project is scored against a baseline, including the results that don't flatter it.
 
-```console
-$ cat about.txt
-```
+| Project | What I measured | Stack |
+|---|---|---|
+| **[small-model-tool-use](https://github.com/Dhruv-Sharma29/small-model-tool-use)** | LoRA-tuned 7B: 84–94% on unseen tasks over 3 seeds vs 73% for a prompted 14B, about 5x faster. The gain holds only on the tool interface it was trained on. | `Python` `Qwen2.5` `LoRA` `GGUF` |
+| **[reliable-operations-agent](https://github.com/Dhruv-Sharma29/reliable-operations-agent)** | Local 7B agent fixes 15/30 incidents vs 30/30 for a scripted runbook. Policy-checked actions, human approval, append-only audit, crash-safe resume. | `Python` `FastAPI` `PostgreSQL` |
+| **[permission-aware-enterprise-search](https://github.com/Dhruv-Sharma29/permission-aware-enterprise-search)** | 0 permission leaks in 1,368 (question, user) pairs across keyword, vector and hybrid retrieval. Revoked access takes effect on the next request. | `Python` `FastAPI` `pgvector` |
+| **[llm-inference-lab](https://github.com/Dhruv-Sharma29/llm-inference-lab)** | OpenAI-compatible gateway on vLLM: 1,800 requests, 0 errors; throughput up 14x to 16 concurrent requests with near-flat latency. | `Python` `FastAPI` `vLLM` `Prometheus` |
+| **[Ivy-1.5B](https://github.com/Dhruv-Sharma29/Ivy-1.5B)** | Small model trained from scratch for device-control tool calls. At 40M and 300M, accuracy falls from ~92% to 45–56% on held-out phrasings. 1.5B pretraining in progress, no weights yet. | `PyTorch` `Hugging Face` `llama.cpp` |
+| **[Squint](https://github.com/Dhruv-Sharma29/Squint)** | On-device screen OCR for code: 5x fewer character errors than macOS's built-in text recognition, 0.13 s to clipboard. | `Swift` `macOS` |
 
-Hi, I'm **Dhruv Sharma**, an AI Engineer and Data Scientist in training. I build production-grade
-machine-learning systems, from training and experimentation to deployment and monitoring.
+## `~/` merged upstream
 
-> Between Data and Decisions
-
-- Currently exploring **machine learning, computer vision, LLM agents, MLOps, and data engineering**
-- Portfolio: **[dhruvsharma29.vercel.app](https://dhruvsharma29.vercel.app)**
-- Education: **B.Tech CSE (AI & DS), Graphic Era Deemed University**
-
-<br>
+- **[huggingface/datasets](https://github.com/huggingface/datasets)**: [fix `IterableDataset` state_dict freezing when a sibling dataset is created](https://github.com/huggingface/datasets/pull/8992), [resume only once after `load_state_dict`](https://github.com/huggingface/datasets/pull/9009)
+- **[huggingface/peft](https://github.com/huggingface/peft)**: [`add_weighted_adapter` dropped trained `modules_to_save` and trainable tokens](https://github.com/huggingface/peft/pull/4283)
+- **[doobidoo/mcp-memory-service](https://github.com/doobidoo/mcp-memory-service)**: ontology overlay in five phases: [custom types](https://github.com/doobidoo/mcp-memory-service/pull/1903), [node sync](https://github.com/doobidoo/mcp-memory-service/pull/1956), [relationship types](https://github.com/doobidoo/mcp-memory-service/pull/1940), [retention periods](https://github.com/doobidoo/mcp-memory-service/pull/1939), [REST API and dashboard](https://github.com/doobidoo/mcp-memory-service/pull/1963)
+- **[The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent)**: [visible note when a fallback model produced the output](https://github.com/The-PR-Agent/pr-agent/pull/4765)
+- **[DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)**: [bind a PHP base class by its fully qualified name](https://github.com/DeusData/codebase-memory-mcp/pull/3282)
 
 <div align="center">
 
@@ -47,118 +55,9 @@ machine-learning systems, from training and experimentation to deployment and mo
 
 <img src="https://skillicons.dev/icons?i=python,java,cpp,postgres,docker,aws,fastapi,tensorflow,pytorch,opencv,git,github,linux,vscode&perline=10" alt="tech stack">
 
-</div>
-
----
-
-<div align="center">
-
-## `~/` contribution calendar
-
-<!-- 3D contribution calendar, refreshed by .github/workflows/metrics.yml -->
-<img src="assets/metrics.isocalendar.svg" width="90%" alt="Dhruv Sharma contribution calendar">
+<sub>Plus Hugging Face Transformers / PEFT / Datasets, LoRA, vLLM, llama.cpp, pgvector and Flink</sub>
 
 <br><br>
-
-<!-- Snake eats the contribution graph - .github/workflows/snake.yml -->
-<picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="assets/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg">
-  <img src="assets/github-snake.svg" width="100%" alt="snake eating the contribution graph">
-</picture>
-
-</div>
-
----
-
-<div align="center">
-
-## `~/` skill radar
-
-<table>
-<tr>
-<td width="50%" align="center" valign="middle">
-
-<!-- Self-rated radar - edit assets/skills.json, the workflow redraws it -->
-<picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="assets/radar-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/radar-light.svg">
-  <img src="assets/radar-dark.svg" width="400" alt="skill radar chart">
-</picture>
-
-</td>
-<td width="50%" align="center" valign="middle">
-
-<!-- Live radar built from real language byte counts across your repos -->
-<picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="assets/radar-langs-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/radar-langs-light.svg">
-  <img src="assets/radar-langs-dark.svg" width="400" alt="language radar chart">
-</picture>
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-<div align="center">
-
-## `~/` selected work
-
-<!-- Cards generated by scripts/cards.py from assets/projects.json.
-     Stars, forks and language are pulled live from the API on every run. -->
-<table>
-<tr>
-<td width="50%">
-  <a href="https://github.com/Dhruv-Sharma29/llm-inference-lab">
-    <picture>
-      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-llm-inference-lab-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-llm-inference-lab-light.svg">
-      <img src="assets/card-llm-inference-lab-dark.svg" width="420" alt="llm-inference-lab">
-    </picture>
-  </a>
-</td>
-<td width="50%">
-  <a href="https://github.com/Dhruv-Sharma29/reliable-operations-agent">
-    <picture>
-      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-reliable-operations-agent-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-reliable-operations-agent-light.svg">
-      <img src="assets/card-reliable-operations-agent-dark.svg" width="420" alt="reliable-operations-agent">
-    </picture>
-  </a>
-</td>
-</tr>
-<tr>
-<td width="50%">
-  <a href="https://github.com/Dhruv-Sharma29/small-model-tool-use">
-    <picture>
-      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-small-model-tool-use-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-small-model-tool-use-light.svg">
-      <img src="assets/card-small-model-tool-use-dark.svg" width="420" alt="small-model-tool-use">
-    </picture>
-  </a>
-</td>
-</tr>
-</table>
-
-<sub>
-
-| project | result | stack |
-|---|---|---|
-| **[llm-inference-lab](https://github.com/Dhruv-Sharma29/llm-inference-lab)** | 1,800 requests, 0 errors; throughput up 14x to 16 concurrent | `Python` `FastAPI` `vLLM` `Prometheus` |
-| **[reliable-operations-agent](https://github.com/Dhruv-Sharma29/reliable-operations-agent)** | Local 7B agent: 15/30 incidents vs 30/30 for a scripted runbook | `Python` `FastAPI` `PostgreSQL` |
-| **[small-model-tool-use](https://github.com/Dhruv-Sharma29/small-model-tool-use)** | Tuned 7B: 84–94% on unseen tasks vs 73% for a prompted 14B | `Python` `LoRA` `Qwen2.5` `GGUF` |
-
-</sub>
-
-</div>
-
----
-
-<div align="center">
 
 <sub>旅は続いていく</sub>
 
